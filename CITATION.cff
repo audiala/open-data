@@ -1,0 +1,30 @@
+cff-version: 1.2.0
+message: "If you use Audiala Places in research, maps, or software, please cite it as below."
+type: dataset
+title: "Audiala Places: Curated Multilingual Dataset of Travel POIs"
+version: "2026.09.28"
+date-released: "2026-09-28"
+license: CC-BY-4.0
+url: "https://audiala.com"
+repository-code: "https://github.com/audiala/open-data"
+repository-artifact: "https://huggingface.co/datasets/audiala/audiala-places"
+authors:
+  - name: "Audiala Solutions SA"
+    city: "Morges"
+    country: "CH"
+    website: "https://audiala.com"
+    email: "hello@audiala.com"
+keywords:
+  - cultural-heritage
+  - points-of-interest
+  - geojson
+  - wikidata
+  - multilingual
+  - travel
+  - switzerland
+abstract: >-
+  Open CC BY 4.0 dataset of 33,289 cultural landmarks and travel points of
+  interest across 93 countries and ~1,360 cities, with Wikidata QIDs, WGS84
+  coordinates, names and canonical guide URLs on audiala.com in 11 languages,
+  Wikidata PageRank and sitelink fame signals, and a Google Search visibility
+  decile target for machine learning.

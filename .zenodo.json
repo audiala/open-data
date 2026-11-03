@@ -1,0 +1,51 @@
+{
+  "title": "Audiala Places: Curated Multilingual Dataset of 33,289 Cultural & Travel POIs",
+  "upload_type": "dataset",
+  "publication_date": "2026-09-28",
+  "version": "2026.09.28",
+  "license": "cc-by-4.0",
+  "access_right": "open",
+  "language": "eng",
+  "creators": [
+    {
+      "name": "Audiala Solutions SA",
+      "affiliation": "Audiala Solutions SA, Morges, Switzerland"
+    }
+  ],
+  "description": "<p><strong>Audiala Places</strong> is an open, CC BY 4.0 geospatial and multilingual dataset of <strong>33,289 cultural landmarks, museums, monuments, and travel points of interest</strong> across <strong>93 countries</strong> and ~1,360 cities.</p><p>Each record corresponds to a published cultural audio and walking guide on <a href=\"https://audiala.com\">audiala.com</a> and includes a Wikidata QID, WGS84 coordinates, localized names in 11 languages (en, fr, de, es, pt, it, hi, zh, cs, ja, ru), a 50-class controlled category slug, Wikidata PageRank and sitelink fame signals, canonical guide URLs per language, and a relative Google Search visibility decile (<code>search_impressions_decile</code>) for machine-learning benchmarks.</p><p>Methodology and editorial verification pipeline: <a href=\"https://audiala.com/about/editorial-process/\">audiala.com/about/editorial-process/</a> · Live catalog statistics: <a href=\"https://audiala.com/statistics/\">audiala.com/statistics/</a>.</p><p><strong>Attribution:</strong> Data by Audiala — <a href=\"https://audiala.com\">audiala.com</a> (CC BY 4.0).</p>",
+  "keywords": [
+    "cultural heritage",
+    "points of interest",
+    "POI dataset",
+    "geospatial",
+    "GeoJSON",
+    "Wikidata",
+    "multilingual",
+    "tourism",
+    "audio guides",
+    "open data",
+    "Switzerland"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://audiala.com",
+      "relation": "isSupplementTo",
+      "resource_type": "other"
+    },
+    {
+      "identifier": "https://audiala.com/about/editorial-process/",
+      "relation": "isDocumentedBy",
+      "resource_type": "publication-technicalnote"
+    },
+    {
+      "identifier": "https://audiala.com/statistics/",
+      "relation": "isSupplementTo",
+      "resource_type": "dataset"
+    },
+    {
+      "identifier": "https://huggingface.co/datasets/audiala/audiala-places",
+      "relation": "isIdenticalTo",
+      "resource_type": "dataset"
+    }
+  ]
+}
