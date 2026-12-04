@@ -36,6 +36,8 @@ configs:
 
 # Audiala Places — Curated Multilingual Travel POIs
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24847659.svg)](https://doi.org/10.5281/zenodo.24847659)
+
 33,289 travel points of interest across 93 countries, each with a Wikidata
 QID, WGS84 coordinates, names in 11 languages, a type/category slug, fame
 signals (Wikidata PageRank + sitelink count), a link to a published travel

@@ -1,5 +1,7 @@
 # Audiala Places — a curated, multilingual open dataset of travel POIs
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24847659.svg)](https://doi.org/10.5281/zenodo.24847659)
+
 **33,289 places** across **93 countries** and **~1,360 cities**, each with a
 Wikidata QID, coordinates, names in **11 languages**, a type/category slug,
 fame signals, a link to a published travel guide on
@@ -7,7 +9,7 @@ fame signals, a link to a published travel guide on
 how visible each place's guides are in Google Search
 ([`search_impressions_decile`](#ml-task-predict-search-visibility)). Guides are produced by a
 research → drafting → schema-validation → fact-check pipeline
-([how we make our guides](https://audiala.com/about/editorial-process/)); we
+([how we make our guides](https://audiala.com/about/editorial-process)); we
 do not claim a human reads every page.
 
 - `data/audiala-places.geojson` — GeoJSON `FeatureCollection` (55.6 MB)

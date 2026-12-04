@@ -4,6 +4,7 @@ type: dataset
 title: "Audiala Places: Curated Multilingual Dataset of Travel POIs"
 version: "2026.09.28.1"
 date-released: "2026-12-04"
+doi: "10.5281/zenodo.24847659"
 license: CC-BY-4.0
 url: "https://audiala.com"
 repository-code: "https://github.com/audiala/open-data"
